@@ -1,0 +1,19 @@
+# IDE stuff
+build/
+.vs/
+.vscode/
+.cache/
+compile_commands.json
+*.tekst
+
+# Large files
+*.pdb
+*.obj
+*.exp
+
+# Misc
+# Vulkan shader files
+*.spv
+*.exe
+*.ilk
+*.log
